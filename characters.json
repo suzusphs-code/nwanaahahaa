@@ -1,0 +1,3935 @@
+[
+ {
+  "id": "bakery_curse",
+  "name": "Bakery Curse",
+  "rarity": "D",
+  "role": "Support",
+  "tags": [
+   "standard",
+   "cursed_spirit"
+  ],
+  "stats": {
+   "hp": 850,
+   "atk": 55,
+   "def": 60,
+   "spd": 87
+  },
+  "growth": {
+   "hp": 0.0458,
+   "atk": 0.0334,
+   "def": 0.0442,
+   "spd": 0.0136
+  },
+  "crit_rate": 5,
+  "crit_damage": 150,
+  "element": "earth",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "hex",
+   "active2": "mend",
+   "ultimate": "soul_shift",
+   "passive": "p_regen"
+  }
+ },
+ {
+  "id": "fly_head",
+  "name": "Fly Head",
+  "rarity": "D",
+  "role": "Support",
+  "tags": [
+   "standard",
+   "cursed_spirit"
+  ],
+  "stats": {
+   "hp": 900,
+   "atk": 60,
+   "def": 60,
+   "spd": 89
+  },
+  "growth": {
+   "hp": 0.0428,
+   "atk": 0.0394,
+   "def": 0.0458,
+   "spd": 0.0121
+  },
+  "crit_rate": 5,
+  "crit_damage": 150,
+  "element": "wind",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "hex",
+   "active2": "cursed_swarm",
+   "ultimate": "soul_shift",
+   "passive": "p_regen"
+  }
+ },
+ {
+  "id": "iguchi",
+  "name": "Iguchi",
+  "rarity": "D",
+  "role": "Support",
+  "tags": [
+   "standard",
+   "civilian"
+  ],
+  "stats": {
+   "hp": 850,
+   "atk": 60,
+   "def": 60,
+   "spd": 96
+  },
+  "growth": {
+   "hp": 0.0451,
+   "atk": 0.0418,
+   "def": 0.0404,
+   "spd": 0.0123
+  },
+  "crit_rate": 5,
+  "crit_damage": 150,
+  "element": "wind",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "fortify",
+   "active2": "mend",
+   "ultimate": "soul_shift",
+   "passive": "p_last_stand"
+  }
+ },
+ {
+  "id": "jin_itadori",
+  "name": "Jin Itadori",
+  "rarity": "D",
+  "role": "Support",
+  "tags": [
+   "standard",
+   "civilian"
+  ],
+  "stats": {
+   "hp": 870,
+   "atk": 55,
+   "def": 60,
+   "spd": 91
+  },
+  "growth": {
+   "hp": 0.0491,
+   "atk": 0.0428,
+   "def": 0.0456,
+   "spd": 0.0102
+  },
+  "crit_rate": 5,
+  "crit_damage": 150,
+  "element": "earth",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "fortify",
+   "active2": "mend",
+   "ultimate": "soul_shift",
+   "passive": "p_guard"
+  }
+ },
+ {
+  "id": "junpei_yoshino",
+  "name": "Junpei Yoshino",
+  "rarity": "D",
+  "role": "Support",
+  "tags": [
+   "standard",
+   "tokyo",
+   "civilian"
+  ],
+  "stats": {
+   "hp": 900,
+   "atk": 70,
+   "def": 60,
+   "spd": 90
+  },
+  "growth": {
+   "hp": 0.0414,
+   "atk": 0.0395,
+   "def": 0.0426,
+   "spd": 0.0108
+  },
+  "crit_rate": 5,
+  "crit_damage": 150,
+  "element": "water",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "mend",
+   "active2": "hex",
+   "ultimate": "soul_shift",
+   "passive": "p_regen"
+  }
+ },
+ {
+  "id": "nagi_yoshino",
+  "name": "Nagi Yoshino",
+  "rarity": "D",
+  "role": "Support",
+  "tags": [
+   "standard",
+   "civilian"
+  ],
+  "stats": {
+   "hp": 890,
+   "atk": 55,
+   "def": 55,
+   "spd": 90
+  },
+  "growth": {
+   "hp": 0.0466,
+   "atk": 0.0335,
+   "def": 0.0442,
+   "spd": 0.0113
+  },
+  "crit_rate": 5,
+  "crit_damage": 150,
+  "element": "water",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "mend",
+   "active2": "barrier",
+   "ultimate": "soul_shift",
+   "passive": "p_triage"
+  }
+ },
+ {
+  "id": "saori",
+  "name": "Saori",
+  "rarity": "D",
+  "role": "Support",
+  "tags": [
+   "standard",
+   "civilian"
+  ],
+  "stats": {
+   "hp": 930,
+   "atk": 60,
+   "def": 55,
+   "spd": 92
+  },
+  "growth": {
+   "hp": 0.0444,
+   "atk": 0.0331,
+   "def": 0.0439,
+   "spd": 0.0123
+  },
+  "crit_rate": 5,
+  "crit_damage": 150,
+  "element": "earth",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "mend",
+   "active2": "fortify",
+   "ultimate": "soul_shift",
+   "passive": "p_regen"
+  }
+ },
+ {
+  "id": "sasaki",
+  "name": "Sasaki",
+  "rarity": "D",
+  "role": "Support",
+  "tags": [
+   "standard",
+   "civilian"
+  ],
+  "stats": {
+   "hp": 860,
+   "atk": 55,
+   "def": 60,
+   "spd": 88
+  },
+  "growth": {
+   "hp": 0.05,
+   "atk": 0.0331,
+   "def": 0.0403,
+   "spd": 0.013
+  },
+  "crit_rate": 5,
+  "crit_damage": 150,
+  "element": "wind",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "hex",
+   "active2": "mend",
+   "ultimate": "soul_shift",
+   "passive": "p_focus"
+  }
+ },
+ {
+  "id": "takeru",
+  "name": "Takeru",
+  "rarity": "D",
+  "role": "Support",
+  "tags": [
+   "standard",
+   "cursed_corpse"
+  ],
+  "stats": {
+   "hp": 880,
+   "atk": 55,
+   "def": 55,
+   "spd": 86
+  },
+  "growth": {
+   "hp": 0.0461,
+   "atk": 0.0335,
+   "def": 0.0453,
+   "spd": 0.0129
+  },
+  "crit_rate": 5,
+  "crit_damage": 150,
+  "element": "earth",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "mend",
+   "active2": "fortify",
+   "ultimate": "soul_shift",
+   "passive": "p_regen"
+  }
+ },
+ {
+  "id": "tsumiki_fushiguro",
+  "name": "Tsumiki Fushiguro",
+  "rarity": "D",
+  "role": "Support",
+  "tags": [
+   "standard",
+   "civilian"
+  ],
+  "stats": {
+   "hp": 950,
+   "atk": 60,
+   "def": 65,
+   "spd": 91
+  },
+  "growth": {
+   "hp": 0.0453,
+   "atk": 0.0417,
+   "def": 0.0439,
+   "spd": 0.0127
+  },
+  "crit_rate": 5,
+  "crit_damage": 150,
+  "element": "water",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "mend",
+   "active2": "barrier",
+   "ultimate": "soul_shift",
+   "passive": "p_triage"
+  }
+ },
+ {
+  "id": "wasuke_itadori",
+  "name": "Wasuke Itadori",
+  "rarity": "D",
+  "role": "Support",
+  "tags": [
+   "standard",
+   "civilian"
+  ],
+  "stats": {
+   "hp": 850,
+   "atk": 55,
+   "def": 55,
+   "spd": 86
+  },
+  "growth": {
+   "hp": 0.0494,
+   "atk": 0.0359,
+   "def": 0.0462,
+   "spd": 0.0128
+  },
+  "crit_rate": 5,
+  "crit_damage": 150,
+  "element": "earth",
+  "kit": {
+   "basic": "basic_guard",
+   "active1": "fortify",
+   "active2": "mend",
+   "ultimate": "soul_shift",
+   "passive": "p_resolve"
+  }
+ },
+ {
+  "id": "yuko_ozawa",
+  "name": "Yuko Ozawa",
+  "rarity": "D",
+  "role": "Support",
+  "tags": [
+   "standard",
+   "civilian"
+  ],
+  "stats": {
+   "hp": 880,
+   "atk": 55,
+   "def": 60,
+   "spd": 87
+  },
+  "growth": {
+   "hp": 0.0489,
+   "atk": 0.0414,
+   "def": 0.0413,
+   "spd": 0.0106
+  },
+  "crit_rate": 5,
+  "crit_damage": 150,
+  "element": "water",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "mend",
+   "active2": "fortify",
+   "ultimate": "soul_shift",
+   "passive": "p_triage"
+  }
+ },
+ {
+  "id": "akari_nitta",
+  "name": "Akari Nitta",
+  "rarity": "C",
+  "role": "Support",
+  "tags": [
+   "standard",
+   "tokyo"
+  ],
+  "stats": {
+   "hp": 1050,
+   "atk": 75,
+   "def": 75,
+   "spd": 95
+  },
+  "growth": {
+   "hp": 0.0439,
+   "atk": 0.0403,
+   "def": 0.0457,
+   "spd": 0.0105
+  },
+  "crit_rate": 5,
+  "crit_damage": 150,
+  "element": "wind",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "barrier",
+   "active2": "mend",
+   "ultimate": "soul_shift",
+   "passive": "p_triage"
+  }
+ },
+ {
+  "id": "kiyotaka_ijichi",
+  "name": "Kiyotaka Ijichi",
+  "rarity": "C",
+  "role": "Support",
+  "tags": [
+   "standard",
+   "tokyo"
+  ],
+  "stats": {
+   "hp": 1010,
+   "atk": 80,
+   "def": 75,
+   "spd": 96
+  },
+  "growth": {
+   "hp": 0.0495,
+   "atk": 0.0389,
+   "def": 0.0472,
+   "spd": 0.0121
+  },
+  "crit_rate": 5,
+  "crit_damage": 150,
+  "element": "earth",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "barrier",
+   "active2": "mend",
+   "ultimate": "reverse_cursed_technique",
+   "passive": "p_guard"
+  }
+ },
+ {
+  "id": "kogane",
+  "name": "Kogane",
+  "rarity": "C",
+  "role": "Support",
+  "tags": [
+   "standard",
+   "shikigami",
+   "culling_game"
+  ],
+  "stats": {
+   "hp": 1010,
+   "atk": 75,
+   "def": 80,
+   "spd": 98
+  },
+  "growth": {
+   "hp": 0.049,
+   "atk": 0.0413,
+   "def": 0.0471,
+   "spd": 0.0134
+  },
+  "crit_rate": 5,
+  "crit_damage": 150,
+  "element": "void",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "barrier",
+   "active2": "fortify",
+   "ultimate": "soul_shift",
+   "passive": "p_rally_start"
+  }
+ },
+ {
+  "id": "moon_dregs",
+  "name": "Moon Dregs",
+  "rarity": "C",
+  "role": "Control",
+  "tags": [
+   "standard",
+   "shikigami"
+  ],
+  "stats": {
+   "hp": 1070,
+   "atk": 85,
+   "def": 70,
+   "spd": 107
+  },
+  "growth": {
+   "hp": 0.0473,
+   "atk": 0.0436,
+   "def": 0.0369,
+   "spd": 0.0134
+  },
+  "crit_rate": 6,
+  "crit_damage": 150,
+  "element": "water",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "hex",
+   "active2": "barrier",
+   "ultimate": "soul_shift",
+   "passive": "p_regen"
+  }
+ },
+ {
+  "id": "riko_amanai",
+  "name": "Riko Amanai",
+  "rarity": "C",
+  "role": "Support",
+  "tags": [
+   "standard",
+   "star_plasma",
+   "civilian"
+  ],
+  "stats": {
+   "hp": 990,
+   "atk": 70,
+   "def": 75,
+   "spd": 96
+  },
+  "growth": {
+   "hp": 0.0484,
+   "atk": 0.0383,
+   "def": 0.0437,
+   "spd": 0.0113
+  },
+  "crit_rate": 5,
+  "crit_damage": 150,
+  "element": "water",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "mend",
+   "active2": "barrier",
+   "ultimate": "reverse_cursed_technique",
+   "passive": "p_rally_start"
+  }
+ },
+ {
+  "id": "rin_amai",
+  "name": "Rin Amai",
+  "rarity": "C",
+  "role": "Healer",
+  "tags": [
+   "standard",
+   "culling_game"
+  ],
+  "stats": {
+   "hp": 1020,
+   "atk": 70,
+   "def": 80,
+   "spd": 93
+  },
+  "growth": {
+   "hp": 0.0523,
+   "atk": 0.032,
+   "def": 0.0497,
+   "spd": 0.0107
+  },
+  "crit_rate": 5,
+  "crit_damage": 150,
+  "element": "water",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "mend",
+   "active2": "fortify",
+   "ultimate": "reverse_cursed_technique",
+   "passive": "p_triage"
+  }
+ },
+ {
+  "id": "takada_chan",
+  "name": "Takada-chan",
+  "rarity": "C",
+  "role": "Support",
+  "tags": [
+   "standard",
+   "civilian"
+  ],
+  "stats": {
+   "hp": 980,
+   "atk": 75,
+   "def": 80,
+   "spd": 98
+  },
+  "growth": {
+   "hp": 0.0497,
+   "atk": 0.0335,
+   "def": 0.0447,
+   "spd": 0.0138
+  },
+  "crit_rate": 5,
+  "crit_damage": 150,
+  "element": "fire",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "fortify",
+   "active2": "mend",
+   "ultimate": "boogie_woogie",
+   "passive": "p_rally_start"
+  }
+ },
+ {
+  "id": "arata_nitta",
+  "name": "Arata Nitta",
+  "rarity": "B",
+  "role": "Healer",
+  "tags": [
+   "standard",
+   "kyoto"
+  ],
+  "stats": {
+   "hp": 1190,
+   "atk": 90,
+   "def": 95,
+   "spd": 102
+  },
+  "growth": {
+   "hp": 0.0548,
+   "atk": 0.037,
+   "def": 0.0465,
+   "spd": 0.0103
+  },
+  "crit_rate": 5,
+  "crit_damage": 150,
+  "element": "water",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "mend",
+   "active2": "barrier",
+   "ultimate": "reverse_cursed_technique",
+   "passive": "p_triage"
+  }
+ },
+ {
+  "id": "bayer",
+  "name": "Bayer",
+  "rarity": "B",
+  "role": "Assassin",
+  "tags": [
+   "standard",
+   "curse_user",
+   "assassins"
+  ],
+  "stats": {
+   "hp": 990,
+   "atk": 135,
+   "def": 75,
+   "spd": 124
+  },
+  "growth": {
+   "hp": 0.0321,
+   "atk": 0.0576,
+   "def": 0.0338,
+   "spd": 0.018
+  },
+  "crit_rate": 15,
+  "crit_damage": 180,
+  "element": "wind",
+  "kit": {
+   "basic": "basic_slash",
+   "active1": "shadow_step",
+   "active2": "heavy_blow",
+   "ultimate": "playful_cloud",
+   "passive": "p_focus"
+  }
+ },
+ {
+  "id": "centipede_curse",
+  "name": "Centipede Curse",
+  "rarity": "B",
+  "role": "DPS",
+  "tags": [
+   "standard",
+   "cursed_spirit"
+  ],
+  "stats": {
+   "hp": 1090,
+   "atk": 140,
+   "def": 80,
+   "spd": 112
+  },
+  "growth": {
+   "hp": 0.0385,
+   "atk": 0.0622,
+   "def": 0.0352,
+   "spd": 0.0101
+  },
+  "crit_rate": 8,
+  "crit_damage": 160,
+  "element": "earth",
+  "kit": {
+   "basic": "basic_slash",
+   "active1": "cursed_swarm",
+   "active2": "whirlwind",
+   "ultimate": "divergent_fist",
+   "passive": "p_bloodlust"
+  }
+ },
+ {
+  "id": "cyclops_curse",
+  "name": "Cyclops Curse",
+  "rarity": "B",
+  "role": "Tank",
+  "tags": [
+   "standard",
+   "cursed_spirit"
+  ],
+  "stats": {
+   "hp": 1400,
+   "atk": 100,
+   "def": 110,
+   "spd": 88
+  },
+  "growth": {
+   "hp": 0.0596,
+   "atk": 0.0359,
+   "def": 0.0569,
+   "spd": 0.0097
+  },
+  "crit_rate": 5,
+  "crit_damage": 150,
+  "element": "earth",
+  "kit": {
+   "basic": "basic_guard",
+   "active1": "fortify",
+   "active2": "heavy_blow",
+   "ultimate": "boogie_woogie",
+   "passive": "p_guard"
+  }
+ },
+ {
+  "id": "haba",
+  "name": "Haba",
+  "rarity": "B",
+  "role": "DPS",
+  "tags": [
+   "standard",
+   "culling_game"
+  ],
+  "stats": {
+   "hp": 1080,
+   "atk": 135,
+   "def": 80,
+   "spd": 113
+  },
+  "growth": {
+   "hp": 0.0391,
+   "atk": 0.0588,
+   "def": 0.0355,
+   "spd": 0.0125
+  },
+  "crit_rate": 8,
+  "crit_damage": 160,
+  "element": "wind",
+  "kit": {
+   "basic": "basic_slash",
+   "active1": "whirlwind",
+   "active2": "heavy_blow",
+   "ultimate": "divergent_fist",
+   "passive": "p_resolve"
+  }
+ },
+ {
+  "id": "hanyu",
+  "name": "Hanyu",
+  "rarity": "B",
+  "role": "Assassin",
+  "tags": [
+   "standard",
+   "culling_game"
+  ],
+  "stats": {
+   "hp": 1070,
+   "atk": 140,
+   "def": 70,
+   "spd": 122
+  },
+  "growth": {
+   "hp": 0.0351,
+   "atk": 0.059,
+   "def": 0.0302,
+   "spd": 0.0176
+  },
+  "crit_rate": 15,
+  "crit_damage": 180,
+  "element": "fire",
+  "kit": {
+   "basic": "basic_slash",
+   "active1": "shadow_step",
+   "active2": "burn_wave",
+   "ultimate": "playful_cloud",
+   "passive": "p_bloodlust"
+  }
+ },
+ {
+  "id": "inventory_curse",
+  "name": "Inventory Curse",
+  "rarity": "B",
+  "role": "Support",
+  "tags": [
+   "standard",
+   "cursed_spirit"
+  ],
+  "stats": {
+   "hp": 1170,
+   "atk": 105,
+   "def": 95,
+   "spd": 102
+  },
+  "growth": {
+   "hp": 0.0466,
+   "atk": 0.0351,
+   "def": 0.0455,
+   "spd": 0.014
+  },
+  "crit_rate": 5,
+  "crit_damage": 150,
+  "element": "void",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "fortify",
+   "active2": "mend",
+   "ultimate": "soul_shift",
+   "passive": "p_summon_bond"
+  }
+ },
+ {
+  "id": "kasumi_miwa",
+  "name": "Kasumi Miwa",
+  "rarity": "B",
+  "role": "DPS",
+  "tags": [
+   "standard",
+   "kyoto"
+  ],
+  "stats": {
+   "hp": 1110,
+   "atk": 140,
+   "def": 80,
+   "spd": 102
+  },
+  "growth": {
+   "hp": 0.0397,
+   "atk": 0.057,
+   "def": 0.0338,
+   "spd": 0.0106
+  },
+  "crit_rate": 8,
+  "crit_damage": 160,
+  "element": "wind",
+  "kit": {
+   "basic": "basic_slash",
+   "active1": "whirlwind",
+   "active2": "reflect",
+   "ultimate": "divergent_fist",
+   "passive": "p_resolve"
+  }
+ },
+ {
+  "id": "kokun",
+  "name": "Kokun",
+  "rarity": "B",
+  "role": "DPS",
+  "tags": [
+   "standard",
+   "curse_user",
+   "assassins"
+  ],
+  "stats": {
+   "hp": 1070,
+   "atk": 130,
+   "def": 80,
+   "spd": 110
+  },
+  "growth": {
+   "hp": 0.0412,
+   "atk": 0.0569,
+   "def": 0.0358,
+   "spd": 0.0122
+  },
+  "crit_rate": 8,
+  "crit_damage": 160,
+  "element": "earth",
+  "kit": {
+   "basic": "basic_slash",
+   "active1": "heavy_blow",
+   "active2": "fortify",
+   "ultimate": "divergent_fist",
+   "passive": "p_resolve"
+  }
+ },
+ {
+  "id": "mai_zenin",
+  "name": "Mai Zenin",
+  "rarity": "B",
+  "role": "DPS",
+  "tags": [
+   "standard",
+   "kyoto",
+   "zenin"
+  ],
+  "stats": {
+   "hp": 1120,
+   "atk": 130,
+   "def": 80,
+   "spd": 113
+  },
+  "growth": {
+   "hp": 0.038,
+   "atk": 0.055,
+   "def": 0.0378,
+   "spd": 0.0123
+  },
+  "crit_rate": 8,
+  "crit_damage": 160,
+  "element": "earth",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "hairpin",
+   "active2": "shadow_step",
+   "ultimate": "straw_doll_resonance",
+   "passive": "p_focus"
+  }
+ },
+ {
+  "id": "manami_suda",
+  "name": "Manami Suda",
+  "rarity": "B",
+  "role": "Support",
+  "tags": [
+   "standard",
+   "curse_user",
+   "geto_family",
+   "jjk0"
+  ],
+  "stats": {
+   "hp": 1160,
+   "atk": 100,
+   "def": 95,
+   "spd": 103
+  },
+  "growth": {
+   "hp": 0.0452,
+   "atk": 0.0429,
+   "def": 0.047,
+   "spd": 0.0139
+  },
+  "crit_rate": 5,
+  "crit_damage": 150,
+  "element": "wind",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "fortify",
+   "active2": "mend",
+   "ultimate": "soul_shift",
+   "passive": "p_rally_start"
+  }
+ },
+ {
+  "id": "misato_kuroi",
+  "name": "Misato Kuroi",
+  "rarity": "B",
+  "role": "Tank",
+  "tags": [
+   "standard",
+   "star_plasma"
+  ],
+  "stats": {
+   "hp": 1440,
+   "atk": 95,
+   "def": 105,
+   "spd": 85
+  },
+  "growth": {
+   "hp": 0.0586,
+   "atk": 0.0301,
+   "def": 0.0529,
+   "spd": 0.0064
+  },
+  "crit_rate": 5,
+  "crit_damage": 150,
+  "element": "earth",
+  "kit": {
+   "basic": "basic_guard",
+   "active1": "fortify",
+   "active2": "heavy_blow",
+   "ultimate": "boogie_woogie",
+   "passive": "p_guard"
+  }
+ },
+ {
+  "id": "momo_nishimiya",
+  "name": "Momo Nishimiya",
+  "rarity": "B",
+  "role": "Support",
+  "tags": [
+   "standard",
+   "kyoto"
+  ],
+  "stats": {
+   "hp": 1180,
+   "atk": 95,
+   "def": 90,
+   "spd": 114
+  },
+  "growth": {
+   "hp": 0.0431,
+   "atk": 0.0389,
+   "def": 0.0468,
+   "spd": 0.0138
+  },
+  "crit_rate": 5,
+  "crit_damage": 150,
+  "element": "wind",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "whirlwind",
+   "active2": "hex",
+   "ultimate": "dont_move",
+   "passive": "p_rally_start"
+  }
+ },
+ {
+  "id": "ogamis_grandson",
+  "name": "Ogami's Grandson",
+  "rarity": "B",
+  "role": "DPS",
+  "tags": [
+   "standard",
+   "curse_user"
+  ],
+  "stats": {
+   "hp": 1070,
+   "atk": 130,
+   "def": 80,
+   "spd": 111
+  },
+  "growth": {
+   "hp": 0.0393,
+   "atk": 0.0611,
+   "def": 0.036,
+   "spd": 0.0129
+  },
+  "crit_rate": 8,
+  "crit_damage": 160,
+  "element": "earth",
+  "kit": {
+   "basic": "basic_slash",
+   "active1": "heavy_blow",
+   "active2": "whirlwind",
+   "ultimate": "divergent_fist",
+   "passive": "p_resolve"
+  }
+ },
+ {
+  "id": "rabbit_escape",
+  "name": "Rabbit Escape",
+  "rarity": "B",
+  "role": "Support",
+  "tags": [
+   "standard",
+   "shikigami",
+   "zenin"
+  ],
+  "stats": {
+   "hp": 1210,
+   "atk": 100,
+   "def": 95,
+   "spd": 104
+  },
+  "growth": {
+   "hp": 0.0493,
+   "atk": 0.0424,
+   "def": 0.0439,
+   "spd": 0.0122
+  },
+  "crit_rate": 5,
+  "crit_damage": 150,
+  "element": "wind",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "barrier",
+   "active2": "shadow_step",
+   "ultimate": "boogie_woogie",
+   "passive": "p_summon_bond"
+  }
+ },
+ {
+  "id": "remi",
+  "name": "Remi",
+  "rarity": "B",
+  "role": "Control",
+  "tags": [
+   "standard",
+   "culling_game"
+  ],
+  "stats": {
+   "hp": 1080,
+   "atk": 120,
+   "def": 85,
+   "spd": 112
+  },
+  "growth": {
+   "hp": 0.0422,
+   "atk": 0.0396,
+   "def": 0.0355,
+   "spd": 0.0147
+  },
+  "crit_rate": 6,
+  "crit_damage": 150,
+  "element": "earth",
+  "kit": {
+   "basic": "basic_slash",
+   "active1": "hex",
+   "active2": "stun_strike",
+   "ultimate": "straw_doll_resonance",
+   "passive": "p_focus"
+  }
+ },
+ {
+  "id": "roppongi_curse",
+  "name": "Roppongi Curse",
+  "rarity": "B",
+  "role": "Control",
+  "tags": [
+   "standard",
+   "cursed_spirit"
+  ],
+  "stats": {
+   "hp": 1060,
+   "atk": 115,
+   "def": 90,
+   "spd": 118
+  },
+  "growth": {
+   "hp": 0.0449,
+   "atk": 0.0395,
+   "def": 0.0382,
+   "spd": 0.0142
+  },
+  "crit_rate": 6,
+  "crit_damage": 150,
+  "element": "earth",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "hex",
+   "active2": "stun_strike",
+   "ultimate": "soul_shift",
+   "passive": "p_regen"
+  }
+ },
+ {
+  "id": "shiu_kong",
+  "name": "Shiu Kong",
+  "rarity": "B",
+  "role": "Support",
+  "tags": [
+   "standard",
+   "assassins"
+  ],
+  "stats": {
+   "hp": 1100,
+   "atk": 100,
+   "def": 90,
+   "spd": 111
+  },
+  "growth": {
+   "hp": 0.0444,
+   "atk": 0.0419,
+   "def": 0.046,
+   "spd": 0.0138
+  },
+  "crit_rate": 5,
+  "crit_damage": 150,
+  "element": "void",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "hex",
+   "active2": "shadow_step",
+   "ultimate": "soul_shift",
+   "passive": "p_focus"
+  }
+ },
+ {
+  "id": "toad",
+  "name": "Toad",
+  "rarity": "B",
+  "role": "Support",
+  "tags": [
+   "standard",
+   "shikigami",
+   "zenin"
+  ],
+  "stats": {
+   "hp": 1220,
+   "atk": 105,
+   "def": 95,
+   "spd": 112
+  },
+  "growth": {
+   "hp": 0.045,
+   "atk": 0.0415,
+   "def": 0.0472,
+   "spd": 0.0139
+  },
+  "crit_rate": 5,
+  "crit_damage": 150,
+  "element": "water",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "stun_strike",
+   "active2": "fortify",
+   "ultimate": "boogie_woogie",
+   "passive": "p_summon_bond"
+  }
+ },
+ {
+  "id": "yu_haibara",
+  "name": "Yu Haibara",
+  "rarity": "B",
+  "role": "Support",
+  "tags": [
+   "standard",
+   "tokyo"
+  ],
+  "stats": {
+   "hp": 1170,
+   "atk": 100,
+   "def": 85,
+   "spd": 103
+  },
+  "growth": {
+   "hp": 0.0442,
+   "atk": 0.0341,
+   "def": 0.044,
+   "spd": 0.0106
+  },
+  "crit_rate": 5,
+  "crit_damage": 150,
+  "element": "fire",
+  "kit": {
+   "basic": "basic_guard",
+   "active1": "fortify",
+   "active2": "heavy_blow",
+   "ultimate": "boogie_woogie",
+   "passive": "p_rally_start"
+  }
+ },
+ {
+  "id": "catfish_curse",
+  "name": "Catfish Curse",
+  "rarity": "A",
+  "role": "Control",
+  "tags": [
+   "standard",
+   "cursed_spirit"
+  ],
+  "stats": {
+   "hp": 1160,
+   "atk": 140,
+   "def": 100,
+   "spd": 127
+  },
+  "growth": {
+   "hp": 0.0473,
+   "atk": 0.0394,
+   "def": 0.0366,
+   "spd": 0.0132
+  },
+  "crit_rate": 6,
+  "crit_damage": 150,
+  "element": "water",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "stun_strike",
+   "active2": "hex",
+   "ultimate": "dont_move",
+   "passive": "p_regen"
+  }
+ },
+ {
+  "id": "chizuru_hari",
+  "name": "Chizuru Hari",
+  "rarity": "A",
+  "role": "Assassin",
+  "tags": [
+   "standard",
+   "culling_game"
+  ],
+  "stats": {
+   "hp": 1130,
+   "atk": 175,
+   "def": 80,
+   "spd": 126
+  },
+  "growth": {
+   "hp": 0.0355,
+   "atk": 0.0581,
+   "def": 0.032,
+   "spd": 0.0199
+  },
+  "crit_rate": 15,
+  "crit_damage": 180,
+  "element": "void",
+  "kit": {
+   "basic": "basic_slash",
+   "active1": "shadow_step",
+   "active2": "dismantle",
+   "ultimate": "playful_cloud",
+   "passive": "p_bloodlust"
+  }
+ },
+ {
+  "id": "paper_bag_curse_user",
+  "name": "Cloning Curse User",
+  "rarity": "A",
+  "role": "DPS",
+  "tags": [
+   "standard",
+   "curse_user",
+   "assassins"
+  ],
+  "stats": {
+   "hp": 1210,
+   "atk": 180,
+   "def": 90,
+   "spd": 119
+  },
+  "growth": {
+   "hp": 0.0437,
+   "atk": 0.0571,
+   "def": 0.0355,
+   "spd": 0.0137
+  },
+  "crit_rate": 8,
+  "crit_damage": 160,
+  "element": "wind",
+  "kit": {
+   "basic": "basic_slash",
+   "active1": "shadow_step",
+   "active2": "whirlwind",
+   "ultimate": "divergent_fist",
+   "passive": "p_focus"
+  }
+ },
+ {
+  "id": "divine_dogs",
+  "name": "Divine Dogs",
+  "rarity": "A",
+  "role": "Assassin",
+  "tags": [
+   "standard",
+   "shikigami",
+   "zenin"
+  ],
+  "stats": {
+   "hp": 1060,
+   "atk": 180,
+   "def": 80,
+   "spd": 136
+  },
+  "growth": {
+   "hp": 0.0347,
+   "atk": 0.06,
+   "def": 0.028,
+   "spd": 0.0163
+  },
+  "crit_rate": 15,
+  "crit_damage": 180,
+  "element": "void",
+  "kit": {
+   "basic": "basic_slash",
+   "active1": "shadow_step",
+   "active2": "heavy_blow",
+   "ultimate": "playful_cloud",
+   "passive": "p_summon_bond"
+  }
+ },
+ {
+  "id": "great_serpent",
+  "name": "Great Serpent",
+  "rarity": "A",
+  "role": "Control",
+  "tags": [
+   "standard",
+   "shikigami",
+   "zenin"
+  ],
+  "stats": {
+   "hp": 1270,
+   "atk": 140,
+   "def": 95,
+   "spd": 117
+  },
+  "growth": {
+   "hp": 0.0477,
+   "atk": 0.047,
+   "def": 0.0378,
+   "spd": 0.0152
+  },
+  "crit_rate": 6,
+  "crit_damage": 150,
+  "element": "earth",
+  "kit": {
+   "basic": "basic_slash",
+   "active1": "stun_strike",
+   "active2": "heavy_blow",
+   "ultimate": "dont_move",
+   "passive": "p_summon_bond"
+  }
+ },
+ {
+  "id": "haruta_shigemo",
+  "name": "Haruta Shigemo",
+  "rarity": "A",
+  "role": "Assassin",
+  "tags": [
+   "standard",
+   "curse_user"
+  ],
+  "stats": {
+   "hp": 1050,
+   "atk": 165,
+   "def": 80,
+   "spd": 131
+  },
+  "growth": {
+   "hp": 0.0317,
+   "atk": 0.0618,
+   "def": 0.0276,
+   "spd": 0.0196
+  },
+  "crit_rate": 15,
+  "crit_damage": 180,
+  "element": "wind",
+  "kit": {
+   "basic": "basic_slash",
+   "active1": "shadow_step",
+   "active2": "stun_strike",
+   "ultimate": "playful_cloud",
+   "passive": "p_jackpot"
+  }
+ },
+ {
+  "id": "juzo_kumiya",
+  "name": "Juzo Kumiya",
+  "rarity": "A",
+  "role": "DPS",
+  "tags": [
+   "standard",
+   "curse_user"
+  ],
+  "stats": {
+   "hp": 1260,
+   "atk": 170,
+   "def": 95,
+   "spd": 116
+  },
+  "growth": {
+   "hp": 0.0364,
+   "atk": 0.0569,
+   "def": 0.0377,
+   "spd": 0.0108
+  },
+  "crit_rate": 8,
+  "crit_damage": 160,
+  "element": "earth",
+  "kit": {
+   "basic": "basic_slash",
+   "active1": "heavy_blow",
+   "active2": "whirlwind",
+   "ultimate": "overtime",
+   "passive": "p_bloodlust"
+  }
+ },
+ {
+  "id": "ko_guy",
+  "name": "Ko-Guy",
+  "rarity": "A",
+  "role": "DPS",
+  "tags": [
+   "standard",
+   "cursed_spirit"
+  ],
+  "stats": {
+   "hp": 1260,
+   "atk": 160,
+   "def": 90,
+   "spd": 114
+  },
+  "growth": {
+   "hp": 0.0384,
+   "atk": 0.0574,
+   "def": 0.0375,
+   "spd": 0.0123
+  },
+  "crit_rate": 8,
+  "crit_damage": 160,
+  "element": "earth",
+  "kit": {
+   "basic": "basic_slash",
+   "active1": "whirlwind",
+   "active2": "heavy_blow",
+   "ultimate": "divergent_fist",
+   "passive": "p_bloodlust"
+  }
+ },
+ {
+  "id": "mimiko_hasaba",
+  "name": "Mimiko Hasaba",
+  "rarity": "A",
+  "role": "Control",
+  "tags": [
+   "standard",
+   "curse_user",
+   "geto_family",
+   "jjk0"
+  ],
+  "stats": {
+   "hp": 1310,
+   "atk": 150,
+   "def": 100,
+   "spd": 123
+  },
+  "growth": {
+   "hp": 0.0452,
+   "atk": 0.0439,
+   "def": 0.0385,
+   "spd": 0.0137
+  },
+  "crit_rate": 6,
+  "crit_damage": 150,
+  "element": "void",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "hex",
+   "active2": "stun_strike",
+   "ultimate": "straw_doll_resonance",
+   "passive": "p_focus"
+  }
+ },
+ {
+  "id": "nanako_hasaba",
+  "name": "Nanako Hasaba",
+  "rarity": "A",
+  "role": "Support",
+  "tags": [
+   "standard",
+   "curse_user",
+   "geto_family",
+   "jjk0"
+  ],
+  "stats": {
+   "hp": 1260,
+   "atk": 115,
+   "def": 110,
+   "spd": 112
+  },
+  "growth": {
+   "hp": 0.0466,
+   "atk": 0.0411,
+   "def": 0.0442,
+   "spd": 0.0123
+  },
+  "crit_rate": 5,
+  "crit_damage": 150,
+  "element": "void",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "hex",
+   "active2": "barrier",
+   "ultimate": "soul_shift",
+   "passive": "p_rally_start"
+  }
+ },
+ {
+  "id": "nobara_kugisaki",
+  "name": "Nobara Kugisaki",
+  "rarity": "A",
+  "role": "DPS",
+  "tags": [
+   "standard",
+   "tokyo"
+  ],
+  "stats": {
+   "hp": 1220,
+   "atk": 165,
+   "def": 95,
+   "spd": 114
+  },
+  "growth": {
+   "hp": 0.0413,
+   "atk": 0.055,
+   "def": 0.0325,
+   "spd": 0.011
+  },
+  "crit_rate": 10,
+  "crit_damage": 165,
+  "element": "earth",
+  "kit": {
+   "basic": "basic_slash",
+   "active1": "hairpin",
+   "active2": "hex",
+   "ultimate": "straw_doll_resonance",
+   "passive": "p_focus"
+  }
+ },
+ {
+  "id": "nobuaki_zenin",
+  "name": "Nobuaki Zenin",
+  "rarity": "A",
+  "role": "DPS",
+  "tags": [
+   "standard",
+   "zenin"
+  ],
+  "stats": {
+   "hp": 1280,
+   "atk": 180,
+   "def": 85,
+   "spd": 119
+  },
+  "growth": {
+   "hp": 0.0436,
+   "atk": 0.0575,
+   "def": 0.0385,
+   "spd": 0.0104
+  },
+  "crit_rate": 8,
+  "crit_damage": 160,
+  "element": "earth",
+  "kit": {
+   "basic": "basic_slash",
+   "active1": "heavy_blow",
+   "active2": "fortify",
+   "ultimate": "divergent_fist",
+   "passive": "p_rally_start"
+  }
+ },
+ {
+  "id": "nue",
+  "name": "Nue",
+  "rarity": "A",
+  "role": "Control",
+  "tags": [
+   "standard",
+   "shikigami",
+   "zenin"
+  ],
+  "stats": {
+   "hp": 1230,
+   "atk": 140,
+   "def": 105,
+   "spd": 116
+  },
+  "growth": {
+   "hp": 0.0435,
+   "atk": 0.0482,
+   "def": 0.0385,
+   "spd": 0.0162
+  },
+  "crit_rate": 6,
+  "crit_damage": 150,
+  "element": "wind",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "lightning_discharge",
+   "active2": "stun_strike",
+   "ultimate": "dont_move",
+   "passive": "p_summon_bond"
+  }
+ },
+ {
+  "id": "old_man_shikigami_user",
+  "name": "Old Man Shikigami User",
+  "rarity": "A",
+  "role": "Summoner",
+  "tags": [
+   "standard",
+   "curse_user",
+   "assassins"
+  ],
+  "stats": {
+   "hp": 1190,
+   "atk": 150,
+   "def": 95,
+   "spd": 109
+  },
+  "growth": {
+   "hp": 0.0484,
+   "atk": 0.0516,
+   "def": 0.0366,
+   "spd": 0.0109
+  },
+  "crit_rate": 6,
+  "crit_damage": 155,
+  "element": "earth",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "summon_shikigami",
+   "active2": "barrier",
+   "ultimate": "chimera_garden",
+   "passive": "p_summon_bond"
+  }
+ },
+ {
+  "id": "shoko_ieiri",
+  "name": "Shoko Ieiri",
+  "rarity": "A",
+  "role": "Healer",
+  "tags": [
+   "standard",
+   "tokyo"
+  ],
+  "stats": {
+   "hp": 1200,
+   "atk": 90,
+   "def": 95,
+   "spd": 92
+  },
+  "growth": {
+   "hp": 0.0534,
+   "atk": 0.0335,
+   "def": 0.0492,
+   "spd": 0.0104
+  },
+  "crit_rate": 5,
+  "crit_damage": 150,
+  "element": "water",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "mend",
+   "active2": "barrier",
+   "ultimate": "reverse_cursed_technique",
+   "passive": "p_triage"
+  }
+ },
+ {
+  "id": "toshihisa_negi",
+  "name": "Toshihisa Negi",
+  "rarity": "A",
+  "role": "DPS",
+  "tags": [
+   "standard",
+   "curse_user",
+   "geto_family",
+   "jjk0"
+  ],
+  "stats": {
+   "hp": 1180,
+   "atk": 155,
+   "def": 90,
+   "spd": 111
+  },
+  "growth": {
+   "hp": 0.0417,
+   "atk": 0.0592,
+   "def": 0.0359,
+   "spd": 0.0131
+  },
+  "crit_rate": 8,
+  "crit_damage": 160,
+  "element": "fire",
+  "kit": {
+   "basic": "basic_slash",
+   "active1": "heavy_blow",
+   "active2": "whirlwind",
+   "ultimate": "divergent_fist",
+   "passive": "p_resolve"
+  }
+ },
+ {
+  "id": "ui_ui",
+  "name": "Ui Ui",
+  "rarity": "A",
+  "role": "Support",
+  "tags": [
+   "standard"
+  ],
+  "stats": {
+   "hp": 1280,
+   "atk": 120,
+   "def": 115,
+   "spd": 123
+  },
+  "growth": {
+   "hp": 0.049,
+   "atk": 0.0347,
+   "def": 0.0467,
+   "spd": 0.0121
+  },
+  "crit_rate": 5,
+  "crit_damage": 150,
+  "element": "void",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "barrier",
+   "active2": "shadow_step",
+   "ultimate": "dont_move",
+   "passive": "p_guard"
+  }
+ },
+ {
+  "id": "utahime_iori",
+  "name": "Utahime Iori",
+  "rarity": "A",
+  "role": "Support",
+  "tags": [
+   "standard",
+   "kyoto"
+  ],
+  "stats": {
+   "hp": 1210,
+   "atk": 130,
+   "def": 100,
+   "spd": 120
+  },
+  "growth": {
+   "hp": 0.0426,
+   "atk": 0.0344,
+   "def": 0.0472,
+   "spd": 0.0118
+  },
+  "crit_rate": 5,
+  "crit_damage": 150,
+  "element": "wind",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "fortify",
+   "active2": "mend",
+   "ultimate": "reverse_cursed_technique",
+   "passive": "p_rally_start"
+  }
+ },
+ {
+  "id": "yasohachi_bridge_curse",
+  "name": "Yasohachi Bridge Curse",
+  "rarity": "A",
+  "role": "Control",
+  "tags": [
+   "standard",
+   "cursed_spirit"
+  ],
+  "stats": {
+   "hp": 1170,
+   "atk": 135,
+   "def": 100,
+   "spd": 126
+  },
+  "growth": {
+   "hp": 0.0425,
+   "atk": 0.0438,
+   "def": 0.0407,
+   "spd": 0.0139
+  },
+  "crit_rate": 6,
+  "crit_damage": 150,
+  "element": "water",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "hex",
+   "active2": "stun_strike",
+   "ultimate": "soul_shift",
+   "passive": "p_curse_regen"
+  }
+ },
+ {
+  "id": "chojuro_zenin",
+  "name": "Chojuro Zenin",
+  "rarity": "A+",
+  "role": "Control",
+  "tags": [
+   "standard",
+   "zenin"
+  ],
+  "stats": {
+   "hp": 1400,
+   "atk": 160,
+   "def": 110,
+   "spd": 129
+  },
+  "growth": {
+   "hp": 0.0428,
+   "atk": 0.041,
+   "def": 0.0411,
+   "spd": 0.0154
+  },
+  "crit_rate": 6,
+  "crit_damage": 150,
+  "element": "earth",
+  "kit": {
+   "basic": "basic_guard",
+   "active1": "stun_strike",
+   "active2": "fortify",
+   "ultimate": "chimera_garden",
+   "passive": "p_guard"
+  }
+ },
+ {
+  "id": "garuda",
+  "name": "Garuda",
+  "rarity": "A+",
+  "role": "DPS",
+  "tags": [
+   "standard",
+   "shikigami"
+  ],
+  "stats": {
+   "hp": 1240,
+   "atk": 195,
+   "def": 105,
+   "spd": 120
+  },
+  "growth": {
+   "hp": 0.0407,
+   "atk": 0.0594,
+   "def": 0.0386,
+   "spd": 0.0109
+  },
+  "crit_rate": 8,
+  "crit_damage": 160,
+  "element": "earth",
+  "kit": {
+   "basic": "basic_slash",
+   "active1": "star_rage_strike",
+   "active2": "whirlwind",
+   "ultimate": "divergent_fist",
+   "passive": "p_summon_bond"
+  }
+ },
+ {
+  "id": "ogami",
+  "name": "Granny Ogami",
+  "rarity": "A+",
+  "role": "Summoner",
+  "tags": [
+   "standard",
+   "curse_user"
+  ],
+  "stats": {
+   "hp": 1330,
+   "atk": 175,
+   "def": 105,
+   "spd": 125
+  },
+  "growth": {
+   "hp": 0.0463,
+   "atk": 0.0531,
+   "def": 0.0365,
+   "spd": 0.0113
+  },
+  "crit_rate": 6,
+  "crit_damage": 155,
+  "element": "void",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "summon_shikigami",
+   "active2": "hex",
+   "ultimate": "soul_shift",
+   "passive": "p_summon_bond"
+  }
+ },
+ {
+  "id": "jiro_awasaka",
+  "name": "Jiro Awasaka",
+  "rarity": "A+",
+  "role": "Tank",
+  "tags": [
+   "standard",
+   "curse_user"
+  ],
+  "stats": {
+   "hp": 1800,
+   "atk": 150,
+   "def": 160,
+   "spd": 97
+  },
+  "growth": {
+   "hp": 0.0583,
+   "atk": 0.033,
+   "def": 0.0558,
+   "spd": 0.0061
+  },
+  "crit_rate": 5,
+  "crit_damage": 150,
+  "element": "earth",
+  "kit": {
+   "basic": "basic_guard",
+   "active1": "reflect",
+   "active2": "fortify",
+   "ultimate": "boogie_woogie",
+   "passive": "p_guard"
+  }
+ },
+ {
+  "id": "kechizu",
+  "name": "Kechizu",
+  "rarity": "A+",
+  "role": "DPS",
+  "tags": [
+   "standard",
+   "death_painting"
+  ],
+  "stats": {
+   "hp": 1350,
+   "atk": 190,
+   "def": 105,
+   "spd": 129
+  },
+  "growth": {
+   "hp": 0.0414,
+   "atk": 0.0562,
+   "def": 0.0347,
+   "spd": 0.0114
+  },
+  "crit_rate": 8,
+  "crit_damage": 160,
+  "element": "water",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "hex",
+   "active2": "burn_wave",
+   "ultimate": "supernova",
+   "passive": "p_curse_regen"
+  }
+ },
+ {
+  "id": "kirara_hoshi",
+  "name": "Kirara Hoshi",
+  "rarity": "A+",
+  "role": "Control",
+  "tags": [
+   "standard",
+   "tokyo"
+  ],
+  "stats": {
+   "hp": 1340,
+   "atk": 160,
+   "def": 105,
+   "spd": 129
+  },
+  "growth": {
+   "hp": 0.0462,
+   "atk": 0.0456,
+   "def": 0.0363,
+   "spd": 0.0164
+  },
+  "crit_rate": 6,
+  "crit_damage": 150,
+  "element": "void",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "hex",
+   "active2": "barrier",
+   "ultimate": "dont_move",
+   "passive": "p_focus"
+  }
+ },
+ {
+  "id": "kuchisake_onna",
+  "name": "Kuchisake-Onna",
+  "rarity": "A+",
+  "role": "Control",
+  "tags": [
+   "standard",
+   "cursed_spirit"
+  ],
+  "stats": {
+   "hp": 1320,
+   "atk": 170,
+   "def": 115,
+   "spd": 124
+  },
+  "growth": {
+   "hp": 0.0481,
+   "atk": 0.0458,
+   "def": 0.0343,
+   "spd": 0.0147
+  },
+  "crit_rate": 6,
+  "crit_damage": 150,
+  "element": "void",
+  "kit": {
+   "basic": "basic_slash",
+   "active1": "stun_strike",
+   "active2": "dismantle",
+   "ultimate": "dont_move",
+   "passive": "p_focus"
+  }
+ },
+ {
+  "id": "larue",
+  "name": "Larue",
+  "rarity": "A+",
+  "role": "Control",
+  "tags": [
+   "standard",
+   "curse_user",
+   "geto_family",
+   "jjk0"
+  ],
+  "stats": {
+   "hp": 1440,
+   "atk": 175,
+   "def": 120,
+   "spd": 135
+  },
+  "growth": {
+   "hp": 0.0455,
+   "atk": 0.0442,
+   "def": 0.0373,
+   "spd": 0.0167
+  },
+  "crit_rate": 6,
+  "crit_damage": 150,
+  "element": "void",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "stun_strike",
+   "active2": "hex",
+   "ultimate": "dont_move",
+   "passive": "p_focus"
+  }
+ },
+ {
+  "id": "max_elephant",
+  "name": "Max Elephant",
+  "rarity": "A+",
+  "role": "Tank",
+  "tags": [
+   "standard",
+   "shikigami",
+   "zenin"
+  ],
+  "stats": {
+   "hp": 1710,
+   "atk": 140,
+   "def": 140,
+   "spd": 99
+  },
+  "growth": {
+   "hp": 0.0616,
+   "atk": 0.0296,
+   "def": 0.0537,
+   "spd": 0.0087
+  },
+  "crit_rate": 5,
+  "crit_damage": 150,
+  "element": "water",
+  "kit": {
+   "basic": "basic_guard",
+   "active1": "fortify",
+   "active2": "whirlwind",
+   "ultimate": "horizon_skandha",
+   "passive": "p_guard"
+  }
+ },
+ {
+  "id": "noritoshi_kamo",
+  "name": "Noritoshi Kamo",
+  "rarity": "A+",
+  "role": "DPS",
+  "tags": [
+   "standard",
+   "kyoto",
+   "kamo"
+  ],
+  "stats": {
+   "hp": 1280,
+   "atk": 190,
+   "def": 100,
+   "spd": 124
+  },
+  "growth": {
+   "hp": 0.0373,
+   "atk": 0.0592,
+   "def": 0.0359,
+   "spd": 0.011
+  },
+  "crit_rate": 8,
+  "crit_damage": 160,
+  "element": "water",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "piercing_blood",
+   "active2": "stun_strike",
+   "ultimate": "supernova",
+   "passive": "p_focus"
+  }
+ },
+ {
+  "id": "panda",
+  "name": "Panda",
+  "rarity": "A+",
+  "role": "Tank",
+  "tags": [
+   "standard",
+   "tokyo",
+   "cursed_corpse"
+  ],
+  "stats": {
+   "hp": 1830,
+   "atk": 150,
+   "def": 150,
+   "spd": 97
+  },
+  "growth": {
+   "hp": 0.0601,
+   "atk": 0.0379,
+   "def": 0.057,
+   "spd": 0.0092
+  },
+  "crit_rate": 5,
+  "crit_damage": 150,
+  "element": "earth",
+  "kit": {
+   "basic": "basic_guard",
+   "active1": "fortify",
+   "active2": "heavy_blow",
+   "ultimate": "overtime",
+   "passive": "p_last_stand"
+  }
+ },
+ {
+  "id": "rainbow_dragon",
+  "name": "Rainbow Dragon",
+  "rarity": "A+",
+  "role": "Tank",
+  "tags": [
+   "standard",
+   "cursed_spirit"
+  ],
+  "stats": {
+   "hp": 1670,
+   "atk": 145,
+   "def": 150,
+   "spd": 97
+  },
+  "growth": {
+   "hp": 0.0591,
+   "atk": 0.0316,
+   "def": 0.0516,
+   "spd": 0.0089
+  },
+  "crit_rate": 5,
+  "crit_damage": 150,
+  "element": "earth",
+  "kit": {
+   "basic": "basic_guard",
+   "active1": "fortify",
+   "active2": "whirlwind",
+   "ultimate": "boogie_woogie",
+   "passive": "p_guard"
+  }
+ },
+ {
+  "id": "ranta_zenin",
+  "name": "Ranta Zenin",
+  "rarity": "A+",
+  "role": "Control",
+  "tags": [
+   "standard",
+   "zenin"
+  ],
+  "stats": {
+   "hp": 1440,
+   "atk": 155,
+   "def": 105,
+   "spd": 136
+  },
+  "growth": {
+   "hp": 0.0466,
+   "atk": 0.0457,
+   "def": 0.0355,
+   "spd": 0.0135
+  },
+  "crit_rate": 6,
+  "crit_damage": 150,
+  "element": "void",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "stun_strike",
+   "active2": "hex",
+   "ultimate": "dont_move",
+   "passive": "p_last_stand"
+  }
+ },
+ {
+  "id": "takuma_ino",
+  "name": "Takuma Ino",
+  "rarity": "A+",
+  "role": "DPS",
+  "tags": [
+   "standard",
+   "tokyo"
+  ],
+  "stats": {
+   "hp": 1360,
+   "atk": 190,
+   "def": 110,
+   "spd": 121
+  },
+  "growth": {
+   "hp": 0.0372,
+   "atk": 0.056,
+   "def": 0.035,
+   "spd": 0.0102
+  },
+  "crit_rate": 8,
+  "crit_damage": 160,
+  "element": "water",
+  "kit": {
+   "basic": "basic_slash",
+   "active1": "whirlwind",
+   "active2": "heavy_blow",
+   "ultimate": "divergent_fist",
+   "passive": "p_resolve"
+  }
+ },
+ {
+  "id": "toge_inumaki",
+  "name": "Toge Inumaki",
+  "rarity": "A+",
+  "role": "Control",
+  "tags": [
+   "standard",
+   "tokyo"
+  ],
+  "stats": {
+   "hp": 1300,
+   "atk": 140,
+   "def": 105,
+   "spd": 120
+  },
+  "growth": {
+   "hp": 0.0455,
+   "atk": 0.0416,
+   "def": 0.037,
+   "spd": 0.0158
+  },
+  "crit_rate": 5,
+  "crit_damage": 150,
+  "element": "wind",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "cursed_speech",
+   "active2": "burn_wave",
+   "ultimate": "dont_move",
+   "passive": "p_last_stand"
+  }
+ },
+ {
+  "id": "aoi_todo",
+  "name": "Aoi Todo",
+  "rarity": "S",
+  "role": "Tank",
+  "tags": [
+   "standard",
+   "kyoto"
+  ],
+  "stats": {
+   "hp": 1900,
+   "atk": 170,
+   "def": 180,
+   "spd": 98
+  },
+  "growth": {
+   "hp": 0.0652,
+   "atk": 0.0311,
+   "def": 0.0536,
+   "spd": 0.0081
+  },
+  "crit_rate": 5,
+  "crit_damage": 150,
+  "element": "fire",
+  "kit": {
+   "basic": "basic_guard",
+   "active1": "fortify",
+   "active2": "reflect",
+   "ultimate": "boogie_woogie",
+   "passive": "p_guard"
+  }
+ },
+ {
+  "id": "atsuya_kusakabe",
+  "name": "Atsuya Kusakabe",
+  "rarity": "S",
+  "role": "Tank",
+  "tags": [
+   "standard",
+   "tokyo"
+  ],
+  "stats": {
+   "hp": 2010,
+   "atk": 170,
+   "def": 180,
+   "spd": 104
+  },
+  "growth": {
+   "hp": 0.0601,
+   "atk": 0.0382,
+   "def": 0.0503,
+   "spd": 0.0083
+  },
+  "crit_rate": 5,
+  "crit_damage": 150,
+  "element": "wind",
+  "kit": {
+   "basic": "basic_slash",
+   "active1": "reflect",
+   "active2": "barrier",
+   "ultimate": "overtime",
+   "passive": "p_guard"
+  }
+ },
+ {
+  "id": "eso",
+  "name": "Eso",
+  "rarity": "S",
+  "role": "DPS",
+  "tags": [
+   "standard",
+   "death_painting"
+  ],
+  "stats": {
+   "hp": 1530,
+   "atk": 240,
+   "def": 115,
+   "spd": 133
+  },
+  "growth": {
+   "hp": 0.0391,
+   "atk": 0.0587,
+   "def": 0.039,
+   "spd": 0.012
+  },
+  "crit_rate": 8,
+  "crit_damage": 160,
+  "element": "water",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "piercing_blood",
+   "active2": "hex",
+   "ultimate": "supernova",
+   "passive": "p_curse_regen"
+  }
+ },
+ {
+  "id": "finger_bearer",
+  "name": "Finger Bearer",
+  "rarity": "S",
+  "role": "DPS",
+  "tags": [
+   "standard",
+   "cursed_spirit",
+   "special_grade"
+  ],
+  "stats": {
+   "hp": 1460,
+   "atk": 230,
+   "def": 120,
+   "spd": 132
+  },
+  "growth": {
+   "hp": 0.0409,
+   "atk": 0.0624,
+   "def": 0.0375,
+   "spd": 0.0121
+  },
+  "crit_rate": 8,
+  "crit_damage": 160,
+  "element": "fire",
+  "kit": {
+   "basic": "basic_slash",
+   "active1": "granite_blast",
+   "active2": "heavy_blow",
+   "ultimate": "iron_mountain",
+   "passive": "p_curse_regen"
+  }
+ },
+ {
+  "id": "iori_hazenoki",
+  "name": "Iori Hazenoki",
+  "rarity": "S",
+  "role": "DPS",
+  "tags": [
+   "standard",
+   "culling_game"
+  ],
+  "stats": {
+   "hp": 1540,
+   "atk": 250,
+   "def": 125,
+   "spd": 135
+  },
+  "growth": {
+   "hp": 0.0401,
+   "atk": 0.0623,
+   "def": 0.0387,
+   "spd": 0.0118
+  },
+  "crit_rate": 8,
+  "crit_damage": 160,
+  "element": "fire",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "burn_wave",
+   "active2": "mend",
+   "ultimate": "reverse_cursed_technique",
+   "passive": "p_regen"
+  }
+ },
+ {
+  "id": "jinichi_zenin",
+  "name": "Jinichi Zenin",
+  "rarity": "S",
+  "role": "DPS",
+  "tags": [
+   "standard",
+   "zenin"
+  ],
+  "stats": {
+   "hp": 1490,
+   "atk": 220,
+   "def": 125,
+   "spd": 126
+  },
+  "growth": {
+   "hp": 0.0401,
+   "atk": 0.0537,
+   "def": 0.0315,
+   "spd": 0.0135
+  },
+  "crit_rate": 8,
+  "crit_damage": 160,
+  "element": "earth",
+  "kit": {
+   "basic": "basic_guard",
+   "active1": "heavy_blow",
+   "active2": "whirlwind",
+   "ultimate": "divergent_fist",
+   "passive": "p_guard"
+  }
+ },
+ {
+  "id": "judgeman",
+  "name": "Judgeman",
+  "rarity": "S",
+  "role": "Control",
+  "tags": [
+   "standard",
+   "shikigami",
+   "culling_game"
+  ],
+  "stats": {
+   "hp": 1610,
+   "atk": 200,
+   "def": 125,
+   "spd": 138
+  },
+  "growth": {
+   "hp": 0.0418,
+   "atk": 0.0411,
+   "def": 0.0367,
+   "spd": 0.0153
+  },
+  "crit_rate": 6,
+  "crit_damage": 150,
+  "element": "void",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "hex",
+   "active2": "stun_strike",
+   "ultimate": "deadly_sentencing",
+   "passive": "p_guard"
+  }
+ },
+ {
+  "id": "kokichi_muta",
+  "name": "Kokichi Muta",
+  "rarity": "S",
+  "role": "Summoner",
+  "tags": [
+   "standard",
+   "kyoto",
+   "cursed_corpse"
+  ],
+  "stats": {
+   "hp": 1650,
+   "atk": 215,
+   "def": 130,
+   "spd": 122
+  },
+  "growth": {
+   "hp": 0.0463,
+   "atk": 0.0504,
+   "def": 0.0348,
+   "spd": 0.0134
+  },
+  "crit_rate": 6,
+  "crit_damage": 155,
+  "element": "fire",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "granite_blast",
+   "active2": "summon_shikigami",
+   "ultimate": "iron_mountain",
+   "passive": "p_last_stand"
+  }
+ },
+ {
+  "id": "masamichi_yaga",
+  "name": "Masamichi Yaga",
+  "rarity": "S",
+  "role": "Summoner",
+  "tags": [
+   "standard",
+   "tokyo"
+  ],
+  "stats": {
+   "hp": 1510,
+   "atk": 210,
+   "def": 130,
+   "spd": 135
+  },
+  "growth": {
+   "hp": 0.0452,
+   "atk": 0.0527,
+   "def": 0.0412,
+   "spd": 0.0112
+  },
+  "crit_rate": 6,
+  "crit_damage": 155,
+  "element": "earth",
+  "kit": {
+   "basic": "basic_guard",
+   "active1": "summon_shikigami",
+   "active2": "fortify",
+   "ultimate": "chimera_garden",
+   "passive": "p_summon_bond"
+  }
+ },
+ {
+  "id": "megumi_fushiguro",
+  "name": "Megumi Fushiguro",
+  "rarity": "S",
+  "role": "Summoner",
+  "tags": [
+   "standard",
+   "tokyo",
+   "zenin"
+  ],
+  "stats": {
+   "hp": 1580,
+   "atk": 210,
+   "def": 130,
+   "spd": 130
+  },
+  "growth": {
+   "hp": 0.0445,
+   "atk": 0.0517,
+   "def": 0.0387,
+   "spd": 0.0123
+  },
+  "crit_rate": 8,
+  "crit_damage": 155,
+  "element": "earth",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "summon_shikigami",
+   "active2": "stun_strike",
+   "ultimate": "chimera_garden",
+   "passive": "p_summon_bond"
+  }
+ },
+ {
+  "id": "ogi_zenin",
+  "name": "Ogi Zenin",
+  "rarity": "S",
+  "role": "DPS",
+  "tags": [
+   "standard",
+   "zenin"
+  ],
+  "stats": {
+   "hp": 1510,
+   "atk": 220,
+   "def": 115,
+   "spd": 125
+  },
+  "growth": {
+   "hp": 0.0375,
+   "atk": 0.061,
+   "def": 0.0385,
+   "spd": 0.0124
+  },
+  "crit_rate": 8,
+  "crit_damage": 160,
+  "element": "fire",
+  "kit": {
+   "basic": "basic_slash",
+   "active1": "burn_wave",
+   "active2": "heavy_blow",
+   "ultimate": "overtime",
+   "passive": "p_resolve"
+  }
+ },
+ {
+  "id": "reggie_star",
+  "name": "Reggie Star",
+  "rarity": "S",
+  "role": "Summoner",
+  "tags": [
+   "standard",
+   "culling_game"
+  ],
+  "stats": {
+   "hp": 1680,
+   "atk": 210,
+   "def": 130,
+   "spd": 127
+  },
+  "growth": {
+   "hp": 0.0436,
+   "atk": 0.0474,
+   "def": 0.0346,
+   "spd": 0.0117
+  },
+  "crit_rate": 6,
+  "crit_damage": 155,
+  "element": "earth",
+  "kit": {
+   "basic": "basic_slash",
+   "active1": "summon_shikigami",
+   "active2": "heavy_blow",
+   "ultimate": "chimera_garden",
+   "passive": "p_resolve"
+  }
+ },
+ {
+  "id": "smallpox_deity",
+  "name": "Smallpox Deity",
+  "rarity": "S",
+  "role": "Control",
+  "tags": [
+   "standard",
+   "cursed_spirit",
+   "special_grade"
+  ],
+  "stats": {
+   "hp": 1570,
+   "atk": 190,
+   "def": 140,
+   "spd": 145
+  },
+  "growth": {
+   "hp": 0.048,
+   "atk": 0.0423,
+   "def": 0.0399,
+   "spd": 0.0135
+  },
+  "crit_rate": 6,
+  "crit_damage": 150,
+  "element": "void",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "hex",
+   "active2": "stun_strike",
+   "ultimate": "self_embodiment",
+   "passive": "p_curse_regen"
+  }
+ },
+ {
+  "id": "tamamo_no_mae",
+  "name": "Tamamo-no-Mae Incarnate",
+  "rarity": "S",
+  "role": "Control",
+  "tags": [
+   "standard",
+   "cursed_spirit",
+   "special_grade",
+   "jjk0"
+  ],
+  "stats": {
+   "hp": 1610,
+   "atk": 205,
+   "def": 130,
+   "spd": 132
+  },
+  "growth": {
+   "hp": 0.0468,
+   "atk": 0.0468,
+   "def": 0.0407,
+   "spd": 0.0162
+  },
+  "crit_rate": 6,
+  "crit_damage": 150,
+  "element": "void",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "hex",
+   "active2": "barrier",
+   "ultimate": "soul_shift",
+   "passive": "p_curse_regen"
+  }
+ },
+ {
+  "id": "yoshinobu_gakuganji",
+  "name": "Yoshinobu Gakuganji",
+  "rarity": "S",
+  "role": "Control",
+  "tags": [
+   "standard",
+   "kyoto"
+  ],
+  "stats": {
+   "hp": 1500,
+   "atk": 195,
+   "def": 135,
+   "spd": 146
+  },
+  "growth": {
+   "hp": 0.0434,
+   "atk": 0.043,
+   "def": 0.0396,
+   "spd": 0.0156
+  },
+  "crit_rate": 6,
+  "crit_damage": 150,
+  "element": "wind",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "cursed_speech",
+   "active2": "burn_wave",
+   "ultimate": "dont_move",
+   "passive": "p_focus"
+  }
+ },
+ {
+  "id": "yuji_itadori",
+  "name": "Yuji Itadori",
+  "rarity": "S",
+  "role": "DPS",
+  "tags": [
+   "standard",
+   "tokyo"
+  ],
+  "stats": {
+   "hp": 1650,
+   "atk": 235,
+   "def": 135,
+   "spd": 136
+  },
+  "growth": {
+   "hp": 0.0436,
+   "atk": 0.0597,
+   "def": 0.0419,
+   "spd": 0.0135
+  },
+  "crit_rate": 12,
+  "crit_damage": 170,
+  "element": "wind",
+  "kit": {
+   "basic": "basic_slash",
+   "active1": "whirlwind",
+   "active2": "heavy_blow",
+   "ultimate": "divergent_fist",
+   "passive": "p_resolve"
+  }
+ },
+ {
+  "id": "choso",
+  "name": "Choso",
+  "rarity": "SS",
+  "role": "DPS",
+  "tags": [
+   "standard",
+   "death_painting"
+  ],
+  "stats": {
+   "hp": 1710,
+   "atk": 300,
+   "def": 140,
+   "spd": 149
+  },
+  "growth": {
+   "hp": 0.0372,
+   "atk": 0.0608,
+   "def": 0.0338,
+   "spd": 0.0135
+  },
+  "crit_rate": 8,
+  "crit_damage": 160,
+  "element": "water",
+  "kit": {
+   "basic": "basic_slash",
+   "active1": "piercing_blood",
+   "active2": "heavy_blow",
+   "ultimate": "supernova",
+   "passive": "p_curse_regen"
+  }
+ },
+ {
+  "id": "dagon",
+  "name": "Dagon",
+  "rarity": "SS",
+  "role": "Summoner",
+  "tags": [
+   "standard",
+   "cursed_spirit",
+   "disaster_curse",
+   "special_grade"
+  ],
+  "stats": {
+   "hp": 1920,
+   "atk": 265,
+   "def": 140,
+   "spd": 136
+  },
+  "growth": {
+   "hp": 0.0412,
+   "atk": 0.0451,
+   "def": 0.0372,
+   "spd": 0.0133
+  },
+  "crit_rate": 6,
+  "crit_damage": 155,
+  "element": "water",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "cursed_swarm",
+   "active2": "barrier",
+   "ultimate": "horizon_skandha",
+   "passive": "p_curse_regen"
+  }
+ },
+ {
+  "id": "dhruv_lakdawalla",
+  "name": "Dhruv Lakdawalla",
+  "rarity": "SS",
+  "role": "Summoner",
+  "tags": [
+   "standard",
+   "culling_game"
+  ],
+  "stats": {
+   "hp": 2000,
+   "atk": 275,
+   "def": 145,
+   "spd": 130
+  },
+  "growth": {
+   "hp": 0.0461,
+   "atk": 0.0466,
+   "def": 0.0365,
+   "spd": 0.0133
+  },
+  "crit_rate": 6,
+  "crit_damage": 155,
+  "element": "earth",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "summon_shikigami",
+   "active2": "cursed_swarm",
+   "ultimate": "chimera_garden",
+   "passive": "p_summon_bond"
+  }
+ },
+ {
+  "id": "fumihiko_takaba",
+  "name": "Fumihiko Takaba",
+  "rarity": "SS",
+  "role": "Support",
+  "tags": [
+   "standard",
+   "culling_game"
+  ],
+  "stats": {
+   "hp": 1940,
+   "atk": 205,
+   "def": 165,
+   "spd": 146
+  },
+  "growth": {
+   "hp": 0.0461,
+   "atk": 0.0373,
+   "def": 0.0452,
+   "spd": 0.0117
+  },
+  "crit_rate": 5,
+  "crit_damage": 150,
+  "element": "wind",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "reflect",
+   "active2": "mend",
+   "ultimate": "comedian_reality",
+   "passive": "p_last_stand"
+  }
+ },
+ {
+  "id": "hana_kurusu",
+  "name": "Hana Kurusu",
+  "rarity": "SS",
+  "role": "Support",
+  "tags": [
+   "standard",
+   "culling_game",
+   "heian"
+  ],
+  "stats": {
+   "hp": 1970,
+   "atk": 210,
+   "def": 160,
+   "spd": 150
+  },
+  "growth": {
+   "hp": 0.0467,
+   "atk": 0.0336,
+   "def": 0.0459,
+   "spd": 0.0111
+  },
+  "crit_rate": 5,
+  "crit_damage": 150,
+  "element": "wind",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "barrier",
+   "active2": "hex",
+   "ultimate": "dont_move",
+   "passive": "p_rally_start"
+  }
+ },
+ {
+  "id": "hanami",
+  "name": "Hanami",
+  "rarity": "SS",
+  "role": "Tank",
+  "tags": [
+   "standard",
+   "cursed_spirit",
+   "disaster_curse",
+   "special_grade"
+  ],
+  "stats": {
+   "hp": 2360,
+   "atk": 205,
+   "def": 205,
+   "spd": 112
+  },
+  "growth": {
+   "hp": 0.06,
+   "atk": 0.0313,
+   "def": 0.0573,
+   "spd": 0.0091
+  },
+  "crit_rate": 5,
+  "crit_damage": 150,
+  "element": "earth",
+  "kit": {
+   "basic": "basic_guard",
+   "active1": "fortify",
+   "active2": "hex",
+   "ultimate": "disaster_plants",
+   "passive": "p_curse_regen"
+  }
+ },
+ {
+  "id": "hiromi_higuruma",
+  "name": "Hiromi Higuruma",
+  "rarity": "SS",
+  "role": "Control",
+  "tags": [
+   "standard",
+   "culling_game"
+  ],
+  "stats": {
+   "hp": 1850,
+   "atk": 245,
+   "def": 150,
+   "spd": 156
+  },
+  "growth": {
+   "hp": 0.0473,
+   "atk": 0.0489,
+   "def": 0.04,
+   "spd": 0.0167
+  },
+  "crit_rate": 6,
+  "crit_damage": 150,
+  "element": "void",
+  "kit": {
+   "basic": "basic_slash",
+   "active1": "stun_strike",
+   "active2": "hex",
+   "ultimate": "deadly_sentencing",
+   "passive": "p_focus"
+  }
+ },
+ {
+  "id": "kento_nanami",
+  "name": "Kento Nanami",
+  "rarity": "SS",
+  "role": "DPS",
+  "tags": [
+   "standard",
+   "tokyo"
+  ],
+  "stats": {
+   "hp": 1800,
+   "atk": 260,
+   "def": 140,
+   "spd": 130
+  },
+  "growth": {
+   "hp": 0.0359,
+   "atk": 0.0664,
+   "def": 0.0347,
+   "spd": 0.0114
+  },
+  "crit_rate": 8,
+  "crit_damage": 160,
+  "element": "void",
+  "kit": {
+   "basic": "basic_slash",
+   "active1": "ratio_technique",
+   "active2": "heavy_blow",
+   "ultimate": "overtime",
+   "passive": "p_resolve"
+  }
+ },
+ {
+  "id": "kurourushi",
+  "name": "Kurourushi",
+  "rarity": "SS",
+  "role": "Summoner",
+  "tags": [
+   "standard",
+   "cursed_spirit",
+   "special_grade",
+   "culling_game"
+  ],
+  "stats": {
+   "hp": 1860,
+   "atk": 255,
+   "def": 150,
+   "spd": 135
+  },
+  "growth": {
+   "hp": 0.0489,
+   "atk": 0.0482,
+   "def": 0.035,
+   "spd": 0.0105
+  },
+  "crit_rate": 6,
+  "crit_damage": 155,
+  "element": "earth",
+  "kit": {
+   "basic": "basic_slash",
+   "active1": "cursed_swarm",
+   "active2": "hex",
+   "ultimate": "horizon_skandha",
+   "passive": "p_curse_regen"
+  }
+ },
+ {
+  "id": "mei_mei",
+  "name": "Mei Mei",
+  "rarity": "SS",
+  "role": "DPS",
+  "tags": [
+   "standard"
+  ],
+  "stats": {
+   "hp": 1860,
+   "atk": 280,
+   "def": 145,
+   "spd": 142
+  },
+  "growth": {
+   "hp": 0.0423,
+   "atk": 0.0575,
+   "def": 0.0341,
+   "spd": 0.0116
+  },
+  "crit_rate": 8,
+  "crit_damage": 160,
+  "element": "void",
+  "kit": {
+   "basic": "basic_slash",
+   "active1": "heavy_blow",
+   "active2": "shadow_step",
+   "ultimate": "black_bird_strike",
+   "passive": "p_bloodlust"
+  }
+ },
+ {
+  "id": "miguel_oduol",
+  "name": "Miguel Oduol",
+  "rarity": "SS",
+  "role": "Tank",
+  "tags": [
+   "standard",
+   "curse_user",
+   "geto_family",
+   "jjk0"
+  ],
+  "stats": {
+   "hp": 2170,
+   "atk": 225,
+   "def": 185,
+   "spd": 123
+  },
+  "growth": {
+   "hp": 0.0603,
+   "atk": 0.0352,
+   "def": 0.0566,
+   "spd": 0.0094
+  },
+  "crit_rate": 5,
+  "crit_damage": 150,
+  "element": "earth",
+  "kit": {
+   "basic": "basic_guard",
+   "active1": "reflect",
+   "active2": "heavy_blow",
+   "ultimate": "boogie_woogie",
+   "passive": "p_guard"
+  }
+ },
+ {
+  "id": "naobito_zenin",
+  "name": "Naobito Zenin",
+  "rarity": "SS",
+  "role": "Assassin",
+  "tags": [
+   "standard",
+   "zenin"
+  ],
+  "stats": {
+   "hp": 1600,
+   "atk": 295,
+   "def": 115,
+   "spd": 168
+  },
+  "growth": {
+   "hp": 0.032,
+   "atk": 0.0646,
+   "def": 0.0327,
+   "spd": 0.0177
+  },
+  "crit_rate": 15,
+  "crit_damage": 180,
+  "element": "wind",
+  "kit": {
+   "basic": "basic_slash",
+   "active1": "projection_dash",
+   "active2": "stun_strike",
+   "ultimate": "playful_cloud",
+   "passive": "p_focus"
+  }
+ },
+ {
+  "id": "naoya_zenin",
+  "name": "Naoya Zenin",
+  "rarity": "SS",
+  "role": "Assassin",
+  "tags": [
+   "standard",
+   "zenin"
+  ],
+  "stats": {
+   "hp": 1700,
+   "atk": 285,
+   "def": 115,
+   "spd": 170
+  },
+  "growth": {
+   "hp": 0.0379,
+   "atk": 0.0633,
+   "def": 0.0271,
+   "spd": 0.0191
+  },
+  "crit_rate": 15,
+  "crit_damage": 180,
+  "element": "wind",
+  "kit": {
+   "basic": "basic_slash",
+   "active1": "projection_dash",
+   "active2": "shadow_step",
+   "ultimate": "playful_cloud",
+   "passive": "p_bloodlust"
+  }
+ },
+ {
+  "id": "takako_uro",
+  "name": "Takako Uro",
+  "rarity": "SS",
+  "role": "Control",
+  "tags": [
+   "standard",
+   "culling_game",
+   "heian"
+  ],
+  "stats": {
+   "hp": 1800,
+   "atk": 250,
+   "def": 155,
+   "spd": 142
+  },
+  "growth": {
+   "hp": 0.0412,
+   "atk": 0.0484,
+   "def": 0.0364,
+   "spd": 0.0137
+  },
+  "crit_rate": 6,
+  "crit_damage": 150,
+  "element": "wind",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "sky_distortion",
+   "active2": "reflect",
+   "ultimate": "thin_ice_breaker",
+   "passive": "p_focus"
+  }
+ },
+ {
+  "id": "uraume",
+  "name": "Uraume",
+  "rarity": "SS",
+  "role": "Control",
+  "tags": [
+   "standard",
+   "curse_user",
+   "heian"
+  ],
+  "stats": {
+   "hp": 1880,
+   "atk": 240,
+   "def": 155,
+   "spd": 158
+  },
+  "growth": {
+   "hp": 0.0429,
+   "atk": 0.0456,
+   "def": 0.0415,
+   "spd": 0.0159
+  },
+  "crit_rate": 6,
+  "crit_damage": 150,
+  "element": "water",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "frost_calm",
+   "active2": "barrier",
+   "ultimate": "dont_move",
+   "passive": "p_focus"
+  }
+ },
+ {
+  "id": "hajime_kashimo",
+  "name": "Hajime Kashimo",
+  "rarity": "SSR",
+  "role": "DPS",
+  "tags": [
+   "limited",
+   "culling_game"
+  ],
+  "stats": {
+   "hp": 2180,
+   "atk": 375,
+   "def": 160,
+   "spd": 166
+  },
+  "growth": {
+   "hp": 0.0413,
+   "atk": 0.0539,
+   "def": 0.033,
+   "spd": 0.0125
+  },
+  "crit_rate": 16,
+  "crit_damage": 185,
+  "element": "wind",
+  "kit": {
+   "basic": "basic_slash",
+   "active1": "lightning_discharge",
+   "active2": "whirlwind",
+   "ultimate": "thunder_god",
+   "passive": "p_bloodlust"
+  }
+ },
+ {
+  "id": "jogo",
+  "name": "Jogo",
+  "rarity": "SSR",
+  "role": "DPS",
+  "tags": [
+   "limited",
+   "cursed_spirit",
+   "disaster_curse",
+   "special_grade"
+  ],
+  "stats": {
+   "hp": 2050,
+   "atk": 375,
+   "def": 145,
+   "spd": 160
+  },
+  "growth": {
+   "hp": 0.0378,
+   "atk": 0.0542,
+   "def": 0.0362,
+   "spd": 0.0114
+  },
+  "crit_rate": 8,
+  "crit_damage": 160,
+  "element": "fire",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "burn_wave",
+   "active2": "granite_blast",
+   "ultimate": "iron_mountain",
+   "passive": "p_curse_regen"
+  }
+ },
+ {
+  "id": "kinji_hakari",
+  "name": "Kinji Hakari",
+  "rarity": "SSR",
+  "role": "Tank",
+  "tags": [
+   "standard",
+   "tokyo",
+   "culling_game"
+  ],
+  "stats": {
+   "hp": 2750,
+   "atk": 285,
+   "def": 215,
+   "spd": 142
+  },
+  "growth": {
+   "hp": 0.058,
+   "atk": 0.0302,
+   "def": 0.0537,
+   "spd": 0.008
+  },
+  "crit_rate": 12,
+  "crit_damage": 165,
+  "element": "fire",
+  "kit": {
+   "basic": "basic_guard",
+   "active1": "heavy_blow",
+   "active2": "fortify",
+   "ultimate": "idle_death_gamble",
+   "passive": "p_jackpot"
+  }
+ },
+ {
+  "id": "mahito",
+  "name": "Mahito",
+  "rarity": "SSR",
+  "role": "Control",
+  "tags": [
+   "limited",
+   "cursed_spirit",
+   "disaster_curse",
+   "special_grade"
+  ],
+  "stats": {
+   "hp": 2130,
+   "atk": 315,
+   "def": 175,
+   "spd": 156
+  },
+  "growth": {
+   "hp": 0.0429,
+   "atk": 0.0416,
+   "def": 0.0368,
+   "spd": 0.0145
+  },
+  "crit_rate": 6,
+  "crit_damage": 150,
+  "element": "void",
+  "kit": {
+   "basic": "basic_slash",
+   "active1": "idle_transfiguration",
+   "active2": "shadow_step",
+   "ultimate": "self_embodiment",
+   "passive": "p_curse_regen"
+  }
+ },
+ {
+  "id": "maki_zenin",
+  "name": "Maki Zenin",
+  "rarity": "SSR",
+  "role": "Assassin",
+  "tags": [
+   "standard",
+   "tokyo",
+   "zenin"
+  ],
+  "stats": {
+   "hp": 2050,
+   "atk": 355,
+   "def": 155,
+   "spd": 174
+  },
+  "growth": {
+   "hp": 0.0369,
+   "atk": 0.062,
+   "def": 0.0321,
+   "spd": 0.0192
+  },
+  "crit_rate": 18,
+  "crit_damage": 190,
+  "element": "void",
+  "kit": {
+   "basic": "basic_slash",
+   "active1": "shadow_step",
+   "active2": "heavy_blow",
+   "ultimate": "playful_cloud",
+   "passive": "p_heavenly_body"
+  }
+ },
+ {
+  "id": "rika_orimoto",
+  "name": "Rika Orimoto",
+  "rarity": "SSR",
+  "role": "Tank",
+  "tags": [
+   "limited",
+   "cursed_spirit",
+   "special_grade",
+   "jjk0"
+  ],
+  "stats": {
+   "hp": 2960,
+   "atk": 265,
+   "def": 235,
+   "spd": 121
+  },
+  "growth": {
+   "hp": 0.0599,
+   "atk": 0.0341,
+   "def": 0.0567,
+   "spd": 0.0086
+  },
+  "crit_rate": 5,
+  "crit_damage": 150,
+  "element": "void",
+  "kit": {
+   "basic": "basic_guard",
+   "active1": "heavy_blow",
+   "active2": "fortify",
+   "ultimate": "rika_full",
+   "passive": "p_summon_bond"
+  }
+ },
+ {
+  "id": "ryu_ishigori",
+  "name": "Ryu Ishigori",
+  "rarity": "SSR",
+  "role": "DPS",
+  "tags": [
+   "standard",
+   "culling_game"
+  ],
+  "stats": {
+   "hp": 2320,
+   "atk": 385,
+   "def": 185,
+   "spd": 140
+  },
+  "growth": {
+   "hp": 0.039,
+   "atk": 0.056,
+   "def": 0.035,
+   "spd": 0.013
+  },
+  "crit_rate": 8,
+  "crit_damage": 160,
+  "element": "fire",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "granite_blast",
+   "active2": "heavy_blow",
+   "ultimate": "iron_mountain",
+   "passive": "p_resolve"
+  }
+ },
+ {
+  "id": "suguru_geto",
+  "name": "Suguru Geto",
+  "rarity": "SSR",
+  "role": "Summoner",
+  "tags": [
+   "limited",
+   "curse_user",
+   "special_grade",
+   "jjk0"
+  ],
+  "stats": {
+   "hp": 2200,
+   "atk": 310,
+   "def": 160,
+   "spd": 149
+  },
+  "growth": {
+   "hp": 0.0457,
+   "atk": 0.0514,
+   "def": 0.037,
+   "spd": 0.0135
+  },
+  "crit_rate": 6,
+  "crit_damage": 155,
+  "element": "void",
+  "kit": {
+   "basic": "basic_slash",
+   "active1": "cursed_swarm",
+   "active2": "summon_shikigami",
+   "ultimate": "maximum_uzumaki",
+   "passive": "p_summon_bond"
+  }
+ },
+ {
+  "id": "tengen",
+  "name": "Tengen",
+  "rarity": "SSR",
+  "role": "Support",
+  "tags": [
+   "limited",
+   "heian",
+   "special_grade"
+  ],
+  "stats": {
+   "hp": 2500,
+   "atk": 220,
+   "def": 230,
+   "spd": 135
+  },
+  "growth": {
+   "hp": 0.0445,
+   "atk": 0.0426,
+   "def": 0.0467,
+   "spd": 0.0109
+  },
+  "crit_rate": 5,
+  "crit_damage": 150,
+  "element": "void",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "barrier",
+   "active2": "reflect",
+   "ultimate": "reverse_cursed_technique",
+   "passive": "p_regen"
+  }
+ },
+ {
+  "id": "toji_fushiguro",
+  "name": "Toji Fushiguro",
+  "rarity": "SSR",
+  "role": "Assassin",
+  "tags": [
+   "limited",
+   "assassins",
+   "zenin"
+  ],
+  "stats": {
+   "hp": 2120,
+   "atk": 370,
+   "def": 160,
+   "spd": 178
+  },
+  "growth": {
+   "hp": 0.0317,
+   "atk": 0.064,
+   "def": 0.0274,
+   "spd": 0.0175
+  },
+  "crit_rate": 20,
+  "crit_damage": 195,
+  "element": "void",
+  "kit": {
+   "basic": "basic_slash",
+   "active1": "shadow_step",
+   "active2": "heavy_blow",
+   "ultimate": "heavenly_restriction",
+   "passive": "p_heavenly_body"
+  }
+ },
+ {
+  "id": "yuki_tsukumo",
+  "name": "Yuki Tsukumo",
+  "rarity": "SSR",
+  "role": "DPS",
+  "tags": [
+   "limited",
+   "special_grade"
+  ],
+  "stats": {
+   "hp": 2280,
+   "atk": 370,
+   "def": 175,
+   "spd": 152
+  },
+  "growth": {
+   "hp": 0.044,
+   "atk": 0.0567,
+   "def": 0.0333,
+   "spd": 0.0127
+  },
+  "crit_rate": 8,
+  "crit_damage": 160,
+  "element": "earth",
+  "kit": {
+   "basic": "basic_slash",
+   "active1": "star_rage_strike",
+   "active2": "heavy_blow",
+   "ultimate": "overtime",
+   "passive": "p_resolve"
+  }
+ },
+ {
+  "id": "yuta_okkotsu",
+  "name": "Yuta Okkotsu",
+  "rarity": "SSR",
+  "role": "DPS",
+  "tags": [
+   "standard",
+   "tokyo",
+   "special_grade"
+  ],
+  "stats": {
+   "hp": 2300,
+   "atk": 320,
+   "def": 170,
+   "spd": 145
+  },
+  "growth": {
+   "hp": 0.0411,
+   "atk": 0.0617,
+   "def": 0.0369,
+   "spd": 0.011
+  },
+  "crit_rate": 10,
+  "crit_damage": 165,
+  "element": "water",
+  "kit": {
+   "basic": "basic_slash",
+   "active1": "rika_summon",
+   "active2": "whirlwind",
+   "ultimate": "rika_full",
+   "passive": "p_rally_start"
+  }
+ },
+ {
+  "id": "kenjaku",
+  "name": "Kenjaku",
+  "rarity": "UR",
+  "role": "Summoner",
+  "tags": [
+   "limited",
+   "curse_user",
+   "special_grade",
+   "heian"
+  ],
+  "stats": {
+   "hp": 2550,
+   "atk": 360,
+   "def": 205,
+   "spd": 162
+  },
+  "growth": {
+   "hp": 0.0451,
+   "atk": 0.0515,
+   "def": 0.0389,
+   "spd": 0.0126
+  },
+  "crit_rate": 6,
+  "crit_damage": 155,
+  "element": "void",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "cursed_swarm",
+   "active2": "barrier",
+   "ultimate": "maximum_uzumaki",
+   "passive": "p_summon_bond"
+  }
+ },
+ {
+  "id": "mahoraga",
+  "name": "Mahoraga",
+  "rarity": "UR",
+  "role": "Tank",
+  "tags": [
+   "limited",
+   "shikigami",
+   "zenin"
+  ],
+  "stats": {
+   "hp": 3100,
+   "atk": 350,
+   "def": 245,
+   "spd": 154
+  },
+  "growth": {
+   "hp": 0.0603,
+   "atk": 0.0328,
+   "def": 0.0534,
+   "spd": 0.0096
+  },
+  "crit_rate": 5,
+  "crit_damage": 150,
+  "element": "void",
+  "kit": {
+   "basic": "basic_guard",
+   "active1": "adaptation_wheel",
+   "active2": "heavy_blow",
+   "ultimate": "sword_of_extermination",
+   "passive": "p_adaptation"
+  }
+ },
+ {
+  "id": "ryomen_sukuna",
+  "name": "Ryomen Sukuna",
+  "rarity": "UR",
+  "role": "DPS",
+  "tags": [
+   "limited",
+   "special_grade",
+   "heian",
+   "curse_user"
+  ],
+  "stats": {
+   "hp": 2580,
+   "atk": 415,
+   "def": 185,
+   "spd": 168
+  },
+  "growth": {
+   "hp": 0.0421,
+   "atk": 0.0655,
+   "def": 0.0401,
+   "spd": 0.0143
+  },
+  "crit_rate": 14,
+  "crit_damage": 180,
+  "element": "fire",
+  "kit": {
+   "basic": "basic_slash",
+   "active1": "dismantle",
+   "active2": "burn_wave",
+   "ultimate": "malevolent_shrine",
+   "passive": "p_bloodlust"
+  }
+ },
+ {
+  "id": "satoru_gojo",
+  "name": "Satoru Gojo",
+  "rarity": "UR",
+  "role": "Control",
+  "tags": [
+   "limited",
+   "tokyo",
+   "gojo_clan",
+   "special_grade"
+  ],
+  "stats": {
+   "hp": 2600,
+   "atk": 350,
+   "def": 200,
+   "spd": 170
+  },
+  "growth": {
+   "hp": 0.0495,
+   "atk": 0.0504,
+   "def": 0.0355,
+   "spd": 0.0148
+  },
+  "crit_rate": 10,
+  "crit_damage": 170,
+  "element": "void",
+  "kit": {
+   "basic": "basic_pulse",
+   "active1": "blue",
+   "active2": "red",
+   "ultimate": "hollow_purple",
+   "passive": "p_infinity"
+  }
+ },
+ {
+  "id": "admin_tester",
+  "name": "Developer Test Unit",
+  "rarity": "ADMIN",
+  "role": "DPS",
+  "tags": [
+   "admin"
+  ],
+  "stats": {
+   "hp": 5000,
+   "atk": 500,
+   "def": 300,
+   "spd": 200
+  },
+  "growth": {
+   "hp": 0.0422,
+   "atk": 0.0409,
+   "def": 0.0402,
+   "spd": 0.0162
+  },
+  "crit_rate": 5,
+  "crit_damage": 150,
+  "element": "void",
+  "kit": {
+   "basic": "basic_slash",
+   "active1": "heavy_blow",
+   "active2": "whirlwind",
+   "ultimate": "admin_smite",
+   "passive": "p_guard"
+  }
+ }
+]

@@ -1,0 +1,53 @@
+[
+ {
+  "id": "standard",
+  "name": "Standard Banner",
+  "type": "standard",
+  "currency": "cursed_tickets",
+  "pity_group": "standard",
+  "pool_tags": [
+   "standard"
+  ]
+ },
+ {
+  "id": "limited_sukuna",
+  "name": "Limited: King of Curses",
+  "type": "limited",
+  "currency": "limited_tickets",
+  "pity_group": "limited",
+  "pool_tags": [
+   "standard"
+  ],
+  "featured": {
+   "rarity": "SSR",
+   "character_ids": [
+    "ryomen_sukuna"
+   ],
+   "rate_up": 50,
+   "guarantee_after_miss": true
+  },
+  "start": "2026-12-01T00:00:00Z",
+  "end": "2027-01-31T00:00:00Z"
+ },
+ {
+  "id": "event_winter",
+  "name": "Event: Winter Festival",
+  "type": "event",
+  "currency": "event_tickets",
+  "pity_group": "event:winter",
+  "pool_tags": [
+   "standard",
+   "event_winter"
+  ],
+  "featured": {
+   "rarity": "SSR",
+   "character_ids": [
+    "frost_sorcerer"
+   ],
+   "rate_up": 50,
+   "guarantee_after_miss": true
+  },
+  "start": "2026-12-01T00:00:00Z",
+  "end": "2027-01-05T00:00:00Z"
+ }
+]
